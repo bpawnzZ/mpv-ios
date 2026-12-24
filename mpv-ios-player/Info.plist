@@ -38,7 +38,7 @@
 	<key>NSAppTransportSecurity</key>
 	<dict>
 		<key>NSAllowsArbitraryLoads</key>
-		<false/>
+		<true/>
 		<key>NSExceptionDomains</key>
 		<dict>
 			<!-- Example: allow a specific test-streaming host over HTTP.
@@ -65,5 +65,47 @@
 
 	<key>NSDocumentsFolderUsageDescription</key>
 	<string>Used to open and play video files you select.</string>
+
+	<key>CFBundleDisplayName</key>
+	<string>mpv</string>
+
+	<key>UIApplicationSceneManifest</key>
+	<dict>
+		<key>UIApplicationSupportsMultipleScenes</key>
+		<false/>
+	</dict>
+
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>dev.aeoncorex.mpv-ios-player</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>mpv</string>
+			</array>
+		</dict>
+	</array>
+
+	<key>CFBundleDocumentTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeName</key>
+			<string>Video</string>
+			<key>LSHandlerRank</key>
+			<string>Alternate</string>
+			<key>LSItemContentTypes</key>
+			<array>
+				<string>public.movie</string>
+				<string>public.mpeg-4</string>
+				<string>public.avi</string>
+				<string>org.matroska.mkv</string>
+				<string>public.mpeg-2-video</string>
+			</array>
+		</dict>
+	</array>
+	<key>LSSupportsOpeningDocumentsInPlace</key>
+	<true/>
 </dict>
 </plist>
+

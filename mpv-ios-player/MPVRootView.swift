@@ -17,7 +17,7 @@ public struct MPVRootView: View {
     public init() {}
 
     public var body: some View {
-        NavigationStack {
+        NavigationView {
             VStack(spacing: 24) {
                 Image("AppLogo")
                     .resizable()
@@ -74,6 +74,11 @@ public struct MPVRootView: View {
                     }
                 }
             )
+            .onReceive(NotificationCenter.default.publisher(for: .mpvOpenURL)) { note in
+                if let u = note.object as? URL {
+                    selectedURL = u
+                }
+            }
             .alert("Open URL", isPresented: $showURLInput) {
                 TextField("https://example.com/video.mp4", text: $urlText)
                     .textInputAutocapitalization(.never)

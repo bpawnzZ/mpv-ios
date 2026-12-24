@@ -28,7 +28,7 @@ struct SubtitleStyleSheet: View {
     private let positionRange: ClosedRange<Double> = 0...150
 
     var body: some View {
-        NavigationStack {
+        NavigationView {
             Form {
                 Section("Delay") {
                     HStack {

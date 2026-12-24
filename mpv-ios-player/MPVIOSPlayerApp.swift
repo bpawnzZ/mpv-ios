@@ -10,6 +10,11 @@ struct MPVIOSPlayerApp: App {
     var body: some Scene {
         WindowGroup {
             MPVRootView()
+                .onOpenURL { incoming in
+                    if let u = OpenURLSupport.mediaURL(from: incoming) {
+                        NotificationCenter.default.post(name: .mpvOpenURL, object: u)
+                    }
+                }
         }
     }
 }

@@ -12,7 +12,7 @@ struct TrackSelectionSheet: View {
     @State private var showSubtitleStyleSheet = false
 
     var body: some View {
-        NavigationStack {
+        NavigationView {
             List {
                 trackSection(title: "Audio", type: .audio) { id in
                     viewModel.selectAudioTrack(id)

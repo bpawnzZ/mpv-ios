@@ -36,7 +36,7 @@ targets:
     # older iOS. If the example app is ever rewritten to avoid these APIs
     # (NavigationView + an iOS-14-compatible dismiss pattern), this can
     # drop back down to match MPVKit's 14.0 floor.
-    deploymentTarget: "16.0"
+    deploymentTarget: "15.0"
     sources:
       - path: mpv-ios-player
     resources:
@@ -51,7 +51,7 @@ targets:
         PRODUCT_BUNDLE_IDENTIFIER: dev.aeoncorex.mpv-ios-player
         SWIFT_VERSION: 5.9
         TARGETED_DEVICE_FAMILY: "1,2"
-        IPHONEOS_DEPLOYMENT_TARGET: "16.0"
+        IPHONEOS_DEPLOYMENT_TARGET: "15.0"
         # mpv-ios-player links MPVKit, which in turn links
         # Libmpv.xcframework (a real ~100MB+ static/binary framework once
         # ffmpeg/libass/libplacebo etc. are merged in) — this needs to

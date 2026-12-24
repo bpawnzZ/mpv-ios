@@ -32,7 +32,7 @@ struct VideoSettingsSheet: View {
     private static let temporalScaleFilters = ["oversample", "linear"]
 
     var body: some View {
-        NavigationStack {
+        NavigationView {
             Form {
                 scalerSection
                 interpolationSection

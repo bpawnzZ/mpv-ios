@@ -9,7 +9,7 @@ struct PlaylistSheet: View {
     @Environment(\.dismiss) private var dismiss
 
     var body: some View {
-        NavigationStack {
+        NavigationView {
             Group {
                 if viewModel.playlist.isEmpty {
                     // Not ContentUnavailableView: iOS 17.0+ only, this
